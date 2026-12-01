@@ -1,0 +1,8 @@
+legal_bert_ecthr/
+legal_bert_model/
+results/
+logs/
+wandb/
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
